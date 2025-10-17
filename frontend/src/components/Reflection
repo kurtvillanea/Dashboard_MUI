@@ -1,0 +1,9 @@
+/* 
+Short Reflection:
+
+Working on the Material-UI table was a great challenge. The TableContainer and TableHead were straightforward, 
+but combining the sorting logic with the pagination was the hardest part. I had to use the .slice() method correctly 
+to display only the current page's data and almost forgot to reset the page state to zero when changing 
+the rows-per-page setting.Mastering this component felt very realistic, as this interactive data presentation is essential 
+in all professional applications. Now, I feel much more confident handling and displaying large datasets cleanly.
+*/
